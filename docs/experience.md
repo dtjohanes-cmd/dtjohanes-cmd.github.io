@@ -3,13 +3,6 @@ hide:
   - toc
   - navigation
 ---
-<!--
-CHECKLIST FOR THIS PAGE:
-- [ ] Replace each [YOUR ...] placeholder with your actual information
-- [ ] Add or remove job entries as needed (copy the format of an existing entry)
-- [ ] Add or remove education entries
-- [ ] Add or remove certifications
--->
 
 # Experience & Education
 
@@ -19,23 +12,31 @@ CHECKLIST FOR THIS PAGE:
 
 <div class="timeline-entry" markdown>
 
-### [YOUR JOB TITLE] — [YOUR COMPANY / ORGANIZATION]
-*[Month Year] – [Month Year or Present] | [City, Country]*
+### Junior Expert Planner — Government of Belu Regency
+*Dec 2021 – Present | Atambua, Indonesia*
 
-- [Describe your main responsibility or achievement in one sentence]
-- [Describe another key task, project, or result]
-- [Describe a tool, method, or skill you applied regularly]
+- Prepare and coordinate regional program and activity planning documents.
+- Compile and analyze program data for performance evaluation and reporting.
 
 </div>
 
 <div class="timeline-entry" markdown>
 
-### [YOUR PREVIOUS JOB TITLE] — [YOUR PREVIOUS COMPANY]
-*[Month Year] – [Month Year] | [City, Country]*
+### Acting Head, Planning & Reporting Sub-Division — Environmental Agency of Belu Regency
+*Jan 2017 – Dec 2021 | Atambua, Indonesia*
 
-- [Describe your main responsibility or achievement in one sentence]
-- [Describe another key task, project, or result]
-- [Describe a tool, method, or skill you applied regularly]
+- Coordinated the agency's work plans, budgets and performance reports.
+- Served concurrently in an interim role at the Social Affairs Agency (Mar – Sep 2017).
+
+</div>
+
+<div class="timeline-entry" markdown>
+
+### Environmental Supervisor — Government of Belu Regency
+*Sep 2014 – Jan 2017 | Atambua, Indonesia*
+
+- Monitored compliance of businesses and activities with environmental requirements.
+- Conducted field inspections and prepared supervision reports.
 
 </div>
 
@@ -45,22 +46,19 @@ CHECKLIST FOR THIS PAGE:
 
 ## Education
 
-### [YOUR DEGREE] in [YOUR FIELD]
-**[YOUR UNIVERSITY]** | *[Year of Graduation]*
-
-[Optional: one sentence about your thesis, specialization, or coursework if relevant]
-
----
-
-### [YOUR PREVIOUS DEGREE] in [YOUR FIELD]
-**[YOUR UNIVERSITY]** | *[Year of Graduation]*
+### Bachelor of Forestry (S.Hut.) in Forest Products Technology
+**Institut Pertanian STIPER, Yogyakarta** | *2006*
 
 ---
 
 ## Certifications
 
-- [Certification Name] — [Issuing Organization], [Year]
-- [Certification Name] — [Issuing Organization], [Year]
-- [Certification Name] — [Issuing Organization], [Year]
-
-*Examples: QGIS Certification, PMP Certification, AWS Certified Cloud Practitioner*
+- Air Dispersion Modeling (AERMOD, CALPUFF, CALINE, HYSPLIT) — Eco Edu with BPUDL ITB, 2023
+- UKL-UPL Preparation — Center for Environmental Studies, UGM, 2023
+- GIS for Environmental Analysis — Eco Edu with BPUDL ITB, 2022
+- System Dynamics for Strategic Environmental Assessment — System Dynamics Center, 2022
+- AutoCAD — LP Smile Group, 2015
+- AMDAL Preparation — Center for Environmental Studies, UGM, 2014
+- AMDAL Fundamentals — Center for Environmental Studies, UGM, 2013
+- Environmental Supervision Fundamentals — Ecoregion Management Center Bali–Nusa Tenggara, 2012
+- Surface Water Quality Sampling and Analysis — PUSARPEDAL Serpong, 2008
