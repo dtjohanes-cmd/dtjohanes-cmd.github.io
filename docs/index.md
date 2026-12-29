@@ -16,14 +16,19 @@ CHECKLIST FOR THIS PAGE:
 - [ ] Add your CV PDF to docs/assets/ and update the filename in the Download CV button
 -->
 
-
-
 <div class="hero">
-  <img src="assets/images/profile.png" alt="[YOUR NAME]" class="profile-photo">
-  <h1>[YOUR NAME]</h1>
-  <p><strong>[YOUR JOB TITLE]</strong></p>
-  <p><em>[YOUR TAGLINE — e.g., Turning spatial data into insights | GIS | Remote Sensing | Python]</em></p>
+  <img src="assets/images/profile.png" alt="JOHANN" class="profile-photo">
+  <h1>JOHANN</h1>
+  <p><strong>GIS ANALYST</strong></p>
+  <p><em>Turning spatial data into insights | GIS | Remote Sensing | Python</em></p>
 </div>
+
+<!-- <div class="hero">
+  <img src="assets/images/profile.png" alt="[JOHANN]" class="profile-photo">
+  <h1>[JOHANN]</h1>
+  <p><strong>[GIS ANALYST]</strong></p>
+  <p><em>[YOUR TAGLINE — e.g., Turning spatial data into insights | GIS | Remote Sensing | Python]</em></p>
+</div> -->
 
 ---
 
@@ -40,7 +45,7 @@ I am a geospatial data scientist with a background in remote sensing and machine
 I work on extracting actionable insights from satellite imagery and large spatial datasets
 using Python, Google Earth Engine, and open-source GIS tools. I am passionate about applying
 GeoAI techniques to real-world challenges in land use mapping, climate monitoring, and urban
-planning. I am currently seeking opportunities in [YOUR TARGET ROLE] in [YOUR TARGET LOCATION].
+planning. I am currently seeking opportunities in GIS ANALYST in REMOTE WORK.
 
 </div>
 
@@ -53,7 +58,7 @@ planning. I am currently seeking opportunities in [YOUR TARGET ROLE] in [YOUR TA
 ---
 
 [View My Projects :material-arrow-right:](projects/index.md){ .md-button .md-button--primary }
-[Download CV :material-download:](assets/[YOUR-NAME]-CV.pdf){ .md-button }
+[Download CV :material-download:](assets/JOHANN-CV.pdf){ .md-button }
 
 
 ---
@@ -118,5 +123,10 @@ planning. I am currently seeking opportunities in [YOUR TARGET ROLE] in [YOUR TA
 
 ## Connect
 
-[GitHub](https://github.com/[YOUR-GITHUB-USERNAME]){ .md-button }
-[LinkedIn](https://linkedin.com/in/[YOUR-LINKEDIN-USERNAME]){ .md-button }
+## Connect
+
+[GitHub](https://github.com/dtjohanes-cmd){ .md-button }
+[LinkedIn](https://linkedin.com/in/johanes-donbosko-toring-0a3797391){ .md-button }
+
+<!-- [GitHub](https://github.com/[dtjohanes-cmd]){ .md-button }
+[LinkedIn](https://linkedin.com/in/[johanes-donbosko-toring-0a3797391]){ .md-button } -->

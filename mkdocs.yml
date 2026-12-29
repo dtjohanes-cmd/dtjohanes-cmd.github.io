@@ -7,11 +7,16 @@
 # Edit all lines marked [YOUR ...] to customize your site
 # ============================================================
 
-site_name: "[YOUR NAME] - Geospatial Portfolio"
-site_description: "Portfolio of [YOUR NAME] — GIS, Remote Sensing, and Spatial Data Science"
-site_author: "[YOUR NAME]"
-# After your site is live, uncomment and set this to your actual GitHub Pages URL:
-#site_url: "https://your-username.github.io/your-repo-name"
+site_name: "JOHANN - Geospatial Portfolio"
+site_description: "Portfolio of JOHANN — GIS, Remote Sensing, and Spatial Data Science"
+site_author: "JOHANN"
+site_url: "https://dtjohanes-cmd.github.io/"
+
+# site_name: "[JOHANN] - Geospatial Portfolio"
+# site_description: "Portfolio of [JOHANN] — GIS, Remote Sensing, and Spatial Data Science"
+# site_author: "[JOHANN]"
+# # After your site is live, uncomment and set this to your actual GitHub Pages URL:
+# site_url: "https://dtjohanes-cmd.github.io/"
 
 theme:
   name: material
@@ -59,16 +64,17 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
-copyright: "Copyright &copy; [YOUR NAME]"
+# copyright: "Copyright &copy; [JOHANN]"
+copyright: "Copyright &copy; JOHANN"
 
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/[YOUR-GITHUB-USERNAME]
+      link: https://github.com/dtjohanes-cmd
     - icon: fontawesome/brands/linkedin
-      link: https://linkedin.com/in/[YOUR-LINKEDIN-USERNAME]
+      link: https://linkedin.com/in/johanes-donbosko-toring-0a3797391
     - icon: material/email
-      link: mailto:[YOUR-EMAIL-ADDRESS]
+      link: mailto:dtjohanes@apps.ipb.ac.id
 
 
 plugins:
