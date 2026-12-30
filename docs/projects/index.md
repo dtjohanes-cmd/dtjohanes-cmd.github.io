@@ -32,16 +32,16 @@ and what you found or built.]
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-notebook.png)
+![](../assets/images/project2-cover.png)
 
-**[Sample Notebook](sample-notebook.ipynb)**
+**[Soil Covariates](soil.ipynb)**
 
 [YOUR PROJECT DESCRIPTION — one or two sentences: what you did, what data you used,
 and what you found or built.]
 
 `Python` `pandas` `Folium`
 
-[View Project →](sample-notebook.ipynb){ .md-button }
+[View Project →](soil.ipynb){ .md-button }
 </div>
 
 <div class="project-card" markdown>
