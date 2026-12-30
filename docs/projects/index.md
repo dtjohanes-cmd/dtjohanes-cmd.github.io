@@ -1,7 +1,7 @@
 ---
 hide:
-  - toc
-  - navigation
+- toc
+- navigation
 ---
 <!--
 CHECKLIST FOR THIS PAGE:
@@ -42,6 +42,18 @@ and what you found or built.]
 `Python` `pandas` `Folium`
 
 [View Project →](sample-notebook.ipynb){ .md-button }
+</div>
+
+<div class="project-card" markdown>
+![Interactive map output for Belu Regency land suitability evaluation](../assets/images/project1-cover.png)
+
+**[Soil Parameter: Land Suitability Evaluation](land-suitability-evaluation.md)**
+
+Evaluating land suitability for paddy and corn in Belu Regency, NTT by integrating SoilGrids (via GEE) with BRMP SDLP soil shapefile data in JupyterLab and Python.
+
+`Google Earth Engine` `JupyterLab` `Python`
+
+[View Project →](land-suitability-evaluation.md){ .md-button }
 </div>
 
 </div>
