@@ -12,13 +12,17 @@ bayangan kartu, hingga penyesuaian layar HP).
 /* =========================================================
    1. FOTO PROFIL DI HALAMAN UTAMA (HOME)
    ========================================================= */
-.profile-photo {
+
+   /* 1. FOTO PROFIL — pakai .md-typeset agar menimpa height: auto bawaan Material */
+.md-typeset .profile-photo {
   border-radius: 50%;             /* Membulatkan sudut 50% agar kotak berubah menjadi lingkaran */
   width: 160px;                   /* Lebar foto ditetapkan 160 piksel */
   height: 160px;                  /* Tinggi foto ditetapkan 160 piksel (persegi agar bulat sempurna) */
+  aspect-ratio: 1 / 1;
   object-fit: cover;              /* Menjaga proporsi foto agar tidak gepeng; kelebihan tepi dipotong rapi */
   display: block;                 /* Menjadikan gambar elemen blok agar bisa ditengahkan dengan margin auto */
   margin: 0 auto 0.75rem auto;    /* Jarak luar: atas 0, kanan auto (tengah), bawah 0.75rem, kiri auto (tengah) */
+  border: 3px solid rgba(255, 255, 255, 0.9); /* Bingkai putih halus agar foto menonjol di atas peta */
 }
 
 /* =========================================================
@@ -107,7 +111,7 @@ Backup blok .hero p lama:
 }
 */
 
-.hero p {                         
+.md-typeset .hero p {                         
   color: #f1f5f9;
   margin-top: 0;                  
   margin-bottom: 0.25rem;         
