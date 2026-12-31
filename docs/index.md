@@ -16,6 +16,9 @@ CHECKLIST FOR THIS PAGE:
 - [ ] Add your CV PDF to docs/assets/ and update the filename in the Download CV button
 -->
 
+<!-- Markdown (.md) — mengatur isi konten (judul, paragraf, foto, tabel proyek). -->
+
+
 <div class="hero">
   <img src="assets/images/profile.png" alt="JOHANN" class="profile-photo">
   <h1>JOHANN</h1>

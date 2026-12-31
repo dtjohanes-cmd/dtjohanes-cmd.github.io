@@ -5,6 +5,7 @@
 # of new items with existing ones
 
 # Edit all lines marked [YOUR ...] to customize your site
+# YAML (mkdocs.yml) — mengatur konfigurasi situs (menu navigasi, tema warna, plugin).
 # ============================================================
 
 site_name: "JOHANN - Geospatial Portfolio"
@@ -31,7 +32,7 @@ theme:
     # Available colors: red, pink, purple, deep purple, indigo, blue, light blue,
     # cyan, teal, green, light green, lime, yellow, amber, orange, deep orange
     - scheme: default            # Light mode
-      primary: indigo
+      primary: deep purple         # indigo is a nice blue color, but you can change it to any other color listed above
       accent: blue
       toggle:
         icon: material/brightness-7

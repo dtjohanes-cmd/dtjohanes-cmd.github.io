@@ -1,114 +1,163 @@
-/* Profile photo on the Home page */
+/* Custom CSS for the personal website */
+
+/* 
+CSS (.css) — mengatur tampilan dan tata letak visual 
+(ukuran & bentuk foto, warna latar, jarak antar elemen, 
+bayangan kartu, hingga penyesuaian layar HP). 
+*/
+
+
+
+
+/* =========================================================
+   1. FOTO PROFIL DI HALAMAN UTAMA (HOME)
+   ========================================================= */
 .profile-photo {
-  border-radius: 50%;
-  width: 160px;
-  height: 160px;
-  object-fit: cover;
-  display: block;
-  margin: 0 auto 0.75rem auto;
+  border-radius: 50%;             /* Membulatkan sudut 50% agar kotak berubah menjadi lingkaran */
+  width: 160px;                   /* Lebar foto ditetapkan 160 piksel */
+  height: 160px;                  /* Tinggi foto ditetapkan 160 piksel (persegi agar bulat sempurna) */
+  object-fit: cover;              /* Menjaga proporsi foto agar tidak gepeng; kelebihan tepi dipotong rapi */
+  display: block;                 /* Menjadikan gambar elemen blok agar bisa ditengahkan dengan margin auto */
+  margin: 0 auto 0.75rem auto;    /* Jarak luar: atas 0, kanan auto (tengah), bawah 0.75rem, kiri auto (tengah) */
 }
 
-/* Hero section on the Home page */
+/* =========================================================
+   2. BAGIAN HERO (BANNER ATAS) DI HALAMAN UTAMA
+   Bagian inilah yang nanti diubah saat menambah hero-image.png
+   ========================================================= */
+
+/*
+  Backup blok .hero lama:
+  - text-align: meratakan teks dan isi di dalamnya ke tengah
+  - padding: ruang dalam kotak (atas 1rem, kanan 1rem, bawah 1.25rem, kiri 1rem)
+  - background: gradasi warna biru lembut miring 135 derajat (3 titik warna)
+  - border-radius: membuat keempat sudut kotak hero sedikit melengkung
+
 .hero {
   text-align: center;
   padding: 1rem 1rem 1.25rem 1rem;
   background: linear-gradient(135deg, #e8f4f8 0%, #f0f7ff 50%, #e8f0fe 100%);
   border-radius: 8px;
 }
+*/
 
-.hero h1 {
-  margin-top: 0.25rem;
-  margin-bottom: 0.25rem;
+
+/* REVISI */
+/* Hero section on the Home page */
+.hero {
+  text-align: center;
+  padding: 1rem 1rem 1.25rem 1rem;
+  background:
+    linear-gradient(135deg, 
+      rgba(232,244,248,0.82) 0%,
+      rgba(240,247,255,0.82) 50%, 
+      rgba(232,240,254,0.82) 100%),
+    url('../images/hero-image.png') center / cover no-repeat;
+  border-radius: 8px;
 }
 
-.hero p {
-  margin-top: 0;
-  margin-bottom: 0.25rem;
+.hero h1 {                        /* Judul utama (h1) yang berada di dalam .hero */
+  margin-top: 0.25rem;            /* Jarak luar atas judul diperkecil menjadi 0.25rem */
+  margin-bottom: 0.25rem;         /* Jarak luar bawah judul diperkecil menjadi 0.25rem */
 }
 
-.hero + hr {
-  margin-top: 0.5rem;
+.hero p {                         /* Paragraf (teks subjudul) di dalam .hero */
+  margin-top: 0;                  /* Menghapus jarak luar atas paragraf */
+  margin-bottom: 0.25rem;         /* Jarak luar bawah paragraf 0.25rem */
 }
 
-/* About Me section on the Home page */
+.hero + hr {                      /* Garis pemisah (--- di Markdown) tepat setelah blok .hero */
+  margin-top: 0.5rem;             /* Menarik jarak atas garis agar tidak terlalu jauh dari .hero */
+}
+
+/* =========================================================
+   3. BAGIAN "ABOUT ME" DI HALAMAN UTAMA
+   ========================================================= */
 .about-section {
-  display: flex;
-  gap: 2rem;
-  align-items: center;
+  display: flex;                  /* Mengaktifkan tata letak Flexbox agar anak elemen (teks & foto) berjajar menyamping */
+  gap: 2rem;                      /* Jarak pemisah antar kolom teks dan foto sebesar 2rem */
+  align-items: center;            /* Menyejajarkan teks dan foto tepat di tengah secara vertikal */
 }
 
 .about-text {
-  flex: 1;
+  flex: 1;                        /* Kolom teks bebas melebar mengisi seluruh sisa ruang horizontal */
 }
 
 .about-image {
-  flex: 0 0 auto;
+  flex: 0 0 auto;                 /* Kolom gambar tidak boleh melebar (0) maupun menyusut (0); ikuti ukuran aslinya (auto) */
 }
 
-.about-image img {
-  width: 400px;
-  border-radius: 8px;
-  display: block;
+.about-image img {                /* Tag gambar (img) di dalam .about-image */
+  width: 400px;                   /* Lebar gambar ditetapkan 400 piksel */
+  border-radius: 8px;             /* Membulatkan keempat sudut gambar sebesar 8 piksel */
+  display: block;                 /* Menghilangkan celah kosong kecil di bawah gambar bawaan elemen inline */
 }
 
+/* Aturan responsif khusus layar kecil (HP / lebar maksimal 600px) */
 @media (max-width: 600px) {
   .about-section {
-    flex-direction: column;
+    flex-direction: column;       /* Teks dan foto ditumpuk vertikal ke bawah, bukan menyamping */
   }
   .about-image img {
-    width: 100%;
+    width: 100%;                  /* Lebar gambar mengikuti penuh lebar layar HP */
   }
 }
 
-/* Timeline on the Experience page */
+/* =========================================================
+   4. GARIS WAKTU (TIMELINE) DI HALAMAN EXPERIENCE
+   ========================================================= */
 .timeline {
-  padding-left: 1.75rem;
-  border-left: 3px solid var(--md-primary-fg-color--light);
+  padding-left: 1.75rem;                              /* Ruang kosong kiri agar teks tidak menempel ke garis vertikal */
+  border-left: 3px solid var(--md-primary-fg-color--light); /* Garis vertikal tebal 3px memakai warna utama terang dari tema Material */
 }
 
-.timeline-entry {
-  position: relative;
-  margin-bottom: 1.75rem;
+.timeline-entry {                 /* Setiap satu blok pengalaman kerja/pendidikan */
+  position: relative;             /* Menjadi titik patokan koordinat bagi titik bulat (::before) di dalamnya */
+  margin-bottom: 1.75rem;         /* Jarak bawah antar satu entri timeline dengan entri berikutnya */
 }
 
-.timeline-entry::before {
-  content: '';
-  position: absolute;
-  left: -2.2rem;
-  top: 0.45rem;
-  width: 0.9rem;
-  height: 0.9rem;
-  border-radius: 50%;
-  background-color: var(--md-primary-fg-color);
-  border: 2px solid var(--md-default-bg-color);
+.timeline-entry::before {         /* Membuat elemen titik bulat tepat sebelum isi tiap entri */
+  content: '';                    /* Wajib ada (meski kosong) agar elemen ::before mau ditampilkan browser */
+  position: absolute;             /* Posisi bebas terhadap kotak induk .timeline-entry */
+  left: -2.2rem;                  /* Geser ke kiri sejauh 2.2rem agar tepat menindih garis vertikal */
+  top: 0.45rem;                   /* Geser sedikit ke bawah agar sejajar dengan baris judul h3 */
+  width: 0.9rem;                  /* Lebar titik bulat */
+  height: 0.9rem;                 /* Tinggi titik bulat (sama dengan lebar) */
+  border-radius: 50%;             /* Membentuk lingkaran penuh */
+  background-color: var(--md-primary-fg-color);       /* Warna isi titik mengikuti warna utama tema */
+  border: 2px solid var(--md-default-bg-color);       /* Garis tepi 2px sewarna latar belakang halaman (efek cincin pemisah) */
 }
 
-.timeline-entry h3 {
-  margin-top: 0;
+.timeline-entry h3 {              /* Judul posisi/peran di dalam entri timeline */
+  margin-top: 0;                  /* Menghapus jarak atas bawaan h3 agar lurus dengan titik bulat */
 }
 
-/* Skills grid cards on the Home page */
-.md-typeset .grid.cards > ul > li {
-  background-color: #f0f7ff;
+/* =========================================================
+   5. KARTU SKILLS (GRID CARDS) DI HALAMAN UTAMA
+   ========================================================= */
+.md-typeset .grid.cards > ul > li { /* Target tiap kartu (li) langsung di dalam daftar grid cards Material */
+  background-color: #f0f7ff;        /* Mengubah latar kartu menjadi biru sangat muda */
 }
 
-/* Project cards on the Projects gallery page */
+/* =========================================================
+   6. KARTU PROYEK DI HALAMAN GALERI PROJECTS
+   ========================================================= */
 .project-card {
-  border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: 8px;
-  padding: 1rem;
-  background-color: #f0f7ff;
-  transition: box-shadow 0.2s;
+  border: 1px solid var(--md-default-fg-color--lightest); /* Garis tepi tipis 1px dengan warna abu halus dari tema */
+  border-radius: 8px;                                     /* Sudut kartu melengkung 8px */
+  padding: 1rem;                                          /* Ruang dalam kartu sebesar 1rem di semua sisi */
+  background-color: #f0f7ff;                              /* Warna latar belakang kartu biru muda */
+  transition: box-shadow 0.2s;                            /* Efek perubahan bayangan dibuat halus selama 0.2 detik */
 }
 
-.project-card:hover {
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+.project-card:hover {             /* Kondisi saat kursor mouse melayang di atas kartu */
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12); /* Menambah bayangan lembut: geser X=0, Y=4px, kabur 16px, hitam transparan 12% */
 }
 
-.project-card img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  border-radius: 4px;
-  margin-bottom: 0.75rem;
+.project-card img {               /* Gambar thumbnail di dalam kartu proyek */
+  width: 100%;                    /* Lebar gambar penuh selebar ruang dalam kartu */
+  height: 180px;                  /* Tinggi seragam 180px agar semua kartu rapi sejajar */
+  object-fit: cover;              /* Potong tepi berlebih secara proporsional tanpa mendistorsi gambar */
+  border-radius: 4px;             /* Sudut gambar sedikit melengkung 4px */
+  margin-bottom: 0.75rem;         /* Jarak bawah antara gambar dan judul proyek */
 }
