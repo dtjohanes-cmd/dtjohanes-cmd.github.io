@@ -42,8 +42,9 @@ bayangan kartu, hingga penyesuaian layar HP).
 */
 
 
-/* REVISI */
+/* REVISI 1 */
 /* Hero section on the Home page */
+
 .hero {
   text-align: center;
   padding: 1rem 1rem 1.25rem 1rem;
@@ -52,23 +53,70 @@ bayangan kartu, hingga penyesuaian layar HP).
       rgba(232,244,248,0.82) 0%,
       rgba(240,247,255,0.82) 50%, 
       rgba(232,240,254,0.82) 100%),
-    url('../images/hero-image.png') center / cover no-repeat;
+    url('../images/hero-image.webp') center / cover no-repeat;
   border-radius: 8px;
 }
 
-.hero h1 {                        /* Judul utama (h1) yang berada di dalam .hero */
-  margin-top: 0.25rem;            /* Jarak luar atas judul diperkecil menjadi 0.25rem */
-  margin-bottom: 0.25rem;         /* Jarak luar bawah judul diperkecil menjadi 0.25rem */
+
+/* REVISI 2 */
+/* Hero section on the Home page */
+
+/*
+.hero {
+  text-align: center;
+  padding: 2.5rem 1.5rem 2rem 1.5rem;
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.55), rgba(15, 23, 42, 0.55)),
+    url('../images/hero-image.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 8px;
+  color: #ffffff;
+}
+*/
+
+/*
+Backup blok .h1 lama:
+  - .hero h1: Judul utama (h1) yang berada di dalam .hero
+  - margin-top: Jarak luar atas judul diperkecil menjadi 0.25rem
+  - margin-bottom: Jarak luar bawah judul diperkecil menjadi 0.25rem
+
+.hero h1 {                        
+  margin-top: 0.25rem;            
+  margin-bottom: 0.25rem;         
+}
+*/
+
+.md-typeset .hero h1 {            /* Menimpa warna judul bawaan tema Material */
+  color: #ffffff;
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
 }
 
-.hero p {                         /* Paragraf (teks subjudul) di dalam .hero */
-  margin-top: 0;                  /* Menghapus jarak luar atas paragraf */
-  margin-bottom: 0.25rem;         /* Jarak luar bawah paragraf 0.25rem */
+
+/*
+Backup blok .hero p lama:
+  - .hero p: Paragraf (teks subjudul) yang berada di dalam .hero
+  - margin-top: Jarak luar atas paragraf diperkecil menjadi 0.25rem
+  - margin-bottom: Jarak luar bawah paragraf diperkecil menjadi 0.25rem
+
+.hero p {                        
+  margin-top: 0.25rem;            
+  margin-bottom: 0.25rem;         
+}
+*/
+
+.hero p {                         
+  color: #f1f5f9;
+  margin-top: 0;                  
+  margin-bottom: 0.25rem;         
 }
 
 .hero + hr {                      /* Garis pemisah (--- di Markdown) tepat setelah blok .hero */
   margin-top: 0.5rem;             /* Menarik jarak atas garis agar tidak terlalu jauh dari .hero */
 }
+
 
 /* =========================================================
    3. BAGIAN "ABOUT ME" DI HALAMAN UTAMA

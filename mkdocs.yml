@@ -6,6 +6,8 @@
 
 # Edit all lines marked [YOUR ...] to customize your site
 # YAML (mkdocs.yml) — mengatur konfigurasi situs (menu navigasi, tema warna, plugin).
+# YAML (YAML Ain't Markup Language)
+# mkdocs.yml adalah "pusat pengaturan" seluruh website.
 # ============================================================
 
 site_name: "JOHANN - Geospatial Portfolio"
